@@ -1,0 +1,31 @@
+<div class="calculadora">
+  <!-- Conectamos la variable 'pantalla' para que se vea aquí -->
+  <div class="pantalla">{{ pantalla }}</div>
+  
+  <div class="botones">
+    <!-- Fila 1: Números y división -->
+    <button (click)="presionarNumero('7')">7</button>
+    <button (click)="presionarNumero('8')">8</button>
+    <button (click)="presionarNumero('9')">9</button>
+    <button (click)="presionarOperacion('/')" class="op">/</button>
+
+    <!-- Fila 2: Números y multiplicación -->
+    <button (click)="presionarNumero('4')">4</button>
+    <button (click)="presionarNumero('5')">5</button>
+    <button (click)="presionarNumero('6')">6</button>
+    <button (click)="presionarOperacion('*')" class="op">*</button>
+
+    <!-- Fila 3: Números y resta -->
+    <button (click)="presionarNumero('1')">1</button>
+    <button (click)="presionarNumero('2')">2</button>
+    <button (click)="presionarNumero('3')">3</button>
+    <button (click)="presionarOperacion('-')" class="op">-</button>
+
+    <!-- Fila 4: Limpiar, cero, igual y suma -->
+    <!-- Nota: He cambiado 'do' por 'C' para que se entienda mejor que limpia -->
+    <button (click)="limpiar()" class="clear">C</button>
+    <button (click)="presionarNumero('0')">0</button>
+    <button (click)="calcular()" class="igual">=</button>
+    <button (click)="presionarOperacion('+')" class="op">+</button>
+  </div>
+</div>
